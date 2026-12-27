@@ -207,6 +207,15 @@
     "platform": "https://www.twitch.tv"
   },
   {
+    "name": "Aretaros",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/aretaros",
+    "id": "85394696",
+    "channel_name": "aretaros",
+    "description": "Heya! I am Aretaros aka Are, a PNG Vtuber from Finland in the form of a shapeshifting cat who loves to yap and chill. I stream quite arbitrarily (I'm a cat after all) and the streams themselves are in english or finnish depending on the stream content, but I'll answer to both languages! Welcome!",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/5d242f6e-dd7d-4642-b369-d463f3a6d6f4-profile_image-300x300.png"
+  },
+  {
     "name": "Arimeria",
     "platform": "https://www.twitch.tv",
     "channel": "https://www.twitch.tv/arimeria",
@@ -240,7 +249,7 @@
     "channel": "https://www.twitch.tv/astral_sade",
     "id": "531468985",
     "channel_name": "astral_sade",
-    "description": "I'm Sade and I hope to be your new favorite Finnish content creator, with a chronic cough and janky face tracking! 𐐪𐑂 MDNI 𐐪𐑂 Business email: astrall.sade@gmail.com",
+    "description": "𝐈𝐍𝐃𝐄𝐅𝐈𝐍𝐈𝐓𝐄 𝐇𝐈𝐀𝐓𝐔𝐒 𐐪𐑂 I'm Sade and I hope to be your new favorite Finnish content creator, with a chronic cough and janky face tracking! 𐐪𐑂 MDNI 𐐪𐑂 Business email: astrall.sade@gmail.com",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d2853efc-75e5-4231-bf9b-3af3c559db94-profile_image-300x300.png"
   },
   {
@@ -450,6 +459,24 @@
     "platform": "https://www.twitch.tv"
   },
   {
+    "name": "corpsestein",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/corpsestein",
+    "id": "73049588",
+    "channel_name": "corpsestein",
+    "description": "who the ef is this guy stuck in 2008",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/67b34762-b00a-460d-b32d-b907b2b78e72-profile_image-300x300.png"
+  },
+  {
+    "name": "CuppaBuppa",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/cuppabuppa",
+    "id": "817647717",
+    "channel_name": "cuppabuppa",
+    "description": "0100010001000101010011000101010001000001",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/64e31b8d-2bb5-440d-8b70-0cf94d80575a-profile_image-300x300.png"
+  },
+  {
     "name": "Cuteliest",
     "channel": "https://www.twitch.tv/cuteliest",
     "id": "43543967",
@@ -543,6 +570,15 @@
     "description": "A loathsome space-dwelling creature who calls himself an artist and plays video games",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a83098af-8651-4d13-a08c-45c8048c06ee-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
+  },
+  {
+    "name": "eDuuo",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/eduuo",
+    "id": "1388998084",
+    "channel_name": "eduuo",
+    "description": "Säännöllisen epäsäännöllinen streamaaja joka on jokaisen videopelin most average pelaaja",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/282fbadb-9588-4313-b071-bb3c654f6046-profile_image-300x300.jpeg"
   },
   {
     "name": "Eeriella",
@@ -642,13 +678,31 @@
     "platform": "https://www.twitch.tv"
   },
   {
+    "name": "EvekiuSass",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/evekiusass",
+    "id": "1356893064",
+    "channel_name": "evekiusass",
+    "description": "Joku kaoottinen olento vain | Aamukahvit Ma-Pe klo 7-9",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28cc6baa-ae52-492c-98d8-eb6d24ed7ce9-profile_image-300x300.png"
+  },
+  {
     "name": "EVERIIra",
     "channel": "https://www.twitch.tv/everiira",
     "id": "171919089",
     "channel_name": "everiira",
     "description": "Just a girl somewhere between the real world and her own little universe. Going live whenever the stars align.☆ ★ ⋆｡°✩ ˙⋆✮⋆",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d4b949e3-9287-4880-8ae8-b2c49853695f-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/08da2104-1d1b-4df6-88d8-0afd2cee6c91-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
+  },
+  {
+    "name": "ExileRika",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/exilerika",
+    "id": "44450619",
+    "channel_name": "exilerika",
+    "description": "I am a (she/her) cosmic entity made of improbabilities and uncertainties. If I'm not streaming, I'm watching my friends stream",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d564823-f161-4ea3-ac5f-306ab93b41e0-profile_image-300x300.png"
   },
   {
     "name": "felixtheplant",
@@ -674,7 +728,7 @@
     "id": "72364651",
     "channel_name": "finnishceasar_vt",
     "description": "Hi! i am Aria Dawnstar! i am a average Finnish guy reincarnated in the body of a cute fox girl! I live in the forests of the Faewilds. I found a Streaming setup in a shrine and started to stream to kill time!",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7c05eca1-6a73-43cf-930b-9b95e8b0d001-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/5dfa3276-2291-46ec-b294-1421c0a33172-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
   {
@@ -684,7 +738,7 @@
     "id": "39041755",
     "channel_name": "firekiri",
     "description": "A weasel who likes to play videogames",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/65c5c9c8-1275-4da3-aaea-67557d5cc05e-profile_image-300x300.png"
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02e47e8c-3021-4045-a344-f5bf9d37abcd-profile_image-300x300.png"
   },
   {
     "name": "Flashver",
@@ -736,7 +790,7 @@
     "name": "GHASTLYARACHNID",
     "type": "2D",
     "channel": "https://www.twitch.tv/ghastlyarachnid",
-    "description": "Well hello there! Name's Alexander, a local friendly Karelian spider guy, streamer, artist and fruitcake",
+    "description": "I used to stream but don't anymore ,Currently only focusing on art - links are for my art accounts",
     "channel_name": "ghastlyarachnid",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/38fdd17e-6854-4722-80b3-3f6eaf98c211-profile_image-300x300.png",
     "id": "735305014",
@@ -766,7 +820,7 @@
     "name": "Gisuli",
     "type": "3D",
     "channel": "https://www.twitch.tv/gisuli",
-    "description": "I don't use mic because I want people to be able to chat with me without me talking over some nice music (plus i can't concentrate enough if I need to talk). Bonus streams are whenever I have time I play games, build Gunpla models or do commissions. Sunday is only for my regular drawing streams ",
+    "description": "Welcome fellow cultist! I don't use mic because I want people to be able to chat with me without me talking over music. Bonus streams are whenever I have time; I play games, build Gunpla models or do commissions art. Sunday is my regular drawing stream time.",
     "channel_name": "gisuli",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/047f6bbf-0c3d-4a8b-b12b-bf8768f0cfa4-profile_image-300x300.png",
     "id": "27267718",
@@ -916,7 +970,7 @@
     "name": "HoracchiVT",
     "type": "2D",
     "channel": "https://www.twitch.tv/horacchivt",
-    "description": "| ENVtuber | Hora | he/him | 🔞 | 🏳️‍⚧️  | a bat, not a cat~ | Seison't | Chill vibes~ | 🦇 | Live2D rigging, rigital art, crafting with a handcam, games - you name it! | Fan of all genres | For business: horacchimimi@gmail.com",
+    "description": "| ENVtuber | Hora | he/him | 🔞 | 🏳️‍⚧️  | eldritch malware | Seison't | Chill vibes~ | 🦇 | Live2D rigging, crafting with a handcam, games - you name it! | Fan of all genres | For business: horacchimimi@gmail.com",
     "channel_name": "horacchivt",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f52ad747-3ace-422b-ba27-26b519b2bb14-profile_image-300x300.png",
     "id": "649495149",
@@ -942,6 +996,15 @@
     "platform": "https://www.twitch.tv"
   },
   {
+    "name": "hyypp4_",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/hyypp4_",
+    "id": "679916124",
+    "channel_name": "hyypp4_",
+    "description": "he/him i do art and play games + speak english and finnish poorly",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/4c268e25-733e-4aef-992c-a15e3d9db44a-profile_image-300x300.png"
+  },
+  {
     "name": "i_AMPAR",
     "type": "3D",
     "channel": "https://www.twitch.tv/i_ampar",
@@ -956,7 +1019,7 @@
     "channel": "https://www.twitch.tv/ichikavana",
     "id": "662735244",
     "channel_name": "ichikavana",
-    "description": "Up and coming VTuber",
+    "description": "Hey Heyy! I'm a your local (mostly) cozy barista fox VTuber! Trying to hold on your comfiest place in your heart!",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3b2f6e65-95fd-48de-961c-fed43f1fecb3-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
@@ -1002,7 +1065,7 @@
     "channel": "https://www.twitch.tv/innocentlilith",
     "channel_name": "innocentlilith",
     "description": "Your cute European vampire who is getting bored in her damp old castle! Please stay put while we establish connection up in here! 🏰 We play spoopy spooky games, sometimes on the indie side! (+18) Viewer discretion is advised.",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/468e2cc8-f956-4da9-855d-74134f5b9e04-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/49c68870-987f-4d29-8ab0-86726a8ef51d-profile_image-300x300.png",
     "id": "739608828",
     "platform": "https://www.twitch.tv"
   },
@@ -1165,7 +1228,7 @@
     "channel": "https://www.twitch.tv/kazuyavael",
     "id": "179847370",
     "channel_name": "kazuyavael",
-    "description": "I'm Kazu, I reincarnate and get stronger every day 🐦‍🔥 I stream older releases and a lot of MMO/online-games 🎮 Business 📧: kazudotexe@gmail.com",
+    "description": "I'm Kazu, I stream older releases, indies and MMO/online-games 🎮 Business 📧: kazudotexe@gmail.com",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/5cdd5735-efd1-40ef-b669-4bfa121779fe-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
@@ -1194,7 +1257,7 @@
     "id": "1153264046",
     "channel_name": "kikirakiraa",
     "description": "Hai haii! I'm Kikira Kira and I'm a cosmic axolotl princess with misbehavioral tendencies! No braincells here, just ✨vibes✨ Business: kikiravt@gmail.com",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f433ad79-fc3f-4622-8473-fb03a458cff0-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/071e8d79-b2f7-4b59-aaee-585f0842e5cc-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
   {
@@ -1307,7 +1370,7 @@
     "id": "681343090",
     "channel_name": "lenky64",
     "description": "a composer who sometimes plays games or draws. I usually don't talk, so enjoy the original sounds of the games.",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/98e364ab-1f7e-4dbb-8176-dfc806006a70-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad79f6eb-dbb5-42a7-8727-5f10a02cecfa-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
   {
@@ -1317,7 +1380,7 @@
     "id": "429998965",
     "channel_name": "lillyth_vt",
     "description": "𝑰'𝒎 𝑳𝒊𝒍𝒍𝒚, 𝒚𝒐𝒖𝒓 𝒇𝒂𝒗𝒐𝒓𝒊𝒕𝒆 𝒅𝒆𝒎𝒐𝒏 𝒒𝒖𝒆𝒆𝒏 𝒇𝒓𝒐𝒎 𝒕𝒉𝒆 𝒇𝒓𝒐𝒛𝒆𝒏 𝒏𝒐𝒓𝒕𝒉. 𝑺𝒆𝒅𝒖𝒄𝒕𝒊𝒗𝒆, 𝒔𝒊𝒏𝒊𝒔𝒕𝒆𝒓 𝒂𝒏𝒅 𝒐𝒉.. 𝒔𝒐 𝒉𝒖𝒏𝒈𝒓𝒚 𝒇𝒐𝒓 𝒚𝒐𝒖𝒓 𝒂𝒕𝒕𝒆𝒏𝒕𝒊𝒐𝒏.",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/356a2362-1ff8-411b-b042-c59fe0320ea5-profile_image-300x300.png"
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/202088cf-1b12-41b3-92e4-7b2689df4f4b-profile_image-300x300.png"
   },
   {
     "name": "lilythesin",
@@ -1374,7 +1437,7 @@
     "id": "729921104",
     "channel_name": "lucaixaa",
     "description": "Just call me Luca.",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a371ac62-dde5-4fd1-8e98-1d063f2aa357-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/56d4b641-a0ae-486d-af18-161459d1afd6-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
   {
@@ -1385,6 +1448,15 @@
     "description": "Hey hey! Luca here, i'm a vtuber from finland. I stream everytime i can so stay tuned Luca out! ;)",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad312ad1-b45f-48a8-8866-d3f0dd32bfb7-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
+  },
+  {
+    "name": "lumihiutalevt",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/lumihiutalevt",
+    "id": "478047408",
+    "channel_name": "lumihiutalevt",
+    "description": "Tervetuloa ❄️Lumisudet ❄️ Vtuber striimaaja",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/eb9666e9-314f-43cd-a1e6-a46c99e47a04-profile_image-300x300.png"
   },
   {
     "name": "LumisaVT",
@@ -1425,6 +1497,16 @@
     "platform": "https://www.twitch.tv"
   },
   {
+    "name": "Lunaris_Arts",
+    "type": "3D",
+    "channel": "https://www.twitch.tv/lunaris_arts",
+    "description": "Streamer from Finland here to stream art and play some games.",
+    "channel_name": "lunaris_arts",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8dbd0e31-70ba-4e15-a988-258367f3db36-profile_image-300x300.png",
+    "id": "59963434",
+    "platform": "https://www.twitch.tv"
+  },
+  {
     "name": "LunkkiTV",
     "type": "2D&3D",
     "channel": "https://www.twitch.tv/lunkkitv",
@@ -1443,6 +1525,15 @@
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c1650eb3-d8cf-47e2-9927-cb7c6796f679-profile_image-300x300.png",
     "id": "429543924",
     "platform": "https://www.twitch.tv"
+  },
+  {
+    "name": "luvm1yuki",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/luvm1yuki",
+    "id": "148930766",
+    "channel_name": "luvm1yuki",
+    "description": "nothing personal ♡",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fb4fa365-e124-4841-ac4d-4e6b4b072d12-profile_image-300x300.png"
   },
   {
     "name": "LyrenMeow",
@@ -1537,7 +1628,7 @@
     "id": "682853124",
     "channel_name": "meikamaisteri",
     "description": "Heloo! I'm Meika from the cold land of Finland, and I'm here to show you how to not play games!",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0d7d1928-3fc0-4083-9bfe-182943a37c9a-profile_image-300x300.png"
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e5b85da1-c02d-4983-8204-ddfedd93af63-profile_image-300x300.png"
   },
   {
     "name": "MelMoriVT",
@@ -1545,8 +1636,8 @@
     "channel": "https://www.twitch.tv/melmorivt",
     "id": "404172758",
     "channel_name": "melmorivt",
-    "description": "It's Me Mel  Mori Your Some What Friendly  Eldritch God Of Gluttony.  I don't bite, I Promise! ",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ea94672-ab46-4324-8da7-3d5452bea1bb-profile_image-300x300.png"
+    "description": "I Am Eldritch God Of Gluttony Who lIkes Being Your Chubby Unhinged Overlord",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0f3ae738-3778-4ff9-b7c3-673f79406e95-profile_image-300x300.png"
   },
   {
     "name": "mikantine",
@@ -1632,7 +1723,7 @@
     "id": "762875435",
     "channel_name": "miumousa",
     "description": "Striimailen lähinnä Vtuberina, mutta välillä voi tulla kameraliveä. Seurauksista ei tule alerttia striimissä, mut kiitti! ദ്ദി◝ ⩊ ◜.ᐟ business :: miumaumousa@gmail.com",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/67d35f01-7b4b-45b8-a197-99f1a91f9db1-profile_image-300x300.png"
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6652f279-4f3b-4d50-aa9b-129ab473ab62-profile_image-300x300.png"
   },
   {
     "name": "MiuTuber",
@@ -1755,6 +1846,15 @@
     "platform": "https://www.twitch.tv"
   },
   {
+    "name": "NitenHaku",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/nitenhaku",
+    "id": "150247797",
+    "channel_name": "nitenhaku",
+    "description": "Wandering wind mage. Weekend streamur, starting around ~7 AM UTC. Join the fray with !stats command to duel, compete and level up your character in chat. Coffee, gaming, maybe even coding and D&D",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d59e70b8-599e-4634-baa7-9b9b6e145942-profile_image-300x300.png"
+  },
+  {
     "name": "Not_Dawn_",
     "channel": "https://www.twitch.tv/not_dawn_",
     "id": "709279705",
@@ -1828,7 +1928,7 @@
     "id": "48051009",
     "channel_name": "osmosoosi",
     "description": "I like video games. They are fun. So I play them a lot. Might even stream them sometimes.",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f485c9e3-6f79-4c2e-a678-cf932b846103-profile_image-300x300.png"
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/245f57d3-abeb-44ad-8ff2-0062c8e9868d-profile_image-300x300.png"
   },
   {
     "name": "pastelkia",
@@ -2084,9 +2184,18 @@
     "channel": "https://www.twitch.tv/riipsu",
     "id": "31327832",
     "channel_name": "riipsu",
-    "description": "just a normal elf I promise",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed8170cc-011a-4a7c-86a8-f8cc4a959dc0-profile_image-300x300.png",
+    "description": "it's me riipsu",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/35d0e884-1df9-4291-a4f5-156a3a11256e-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
+  },
+  {
+    "name": "Rimebloom_vt",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/rimebloom_vt",
+    "id": "175098683",
+    "channel_name": "rimebloom_vt",
+    "description": "❄️Just a lil' ice spirit who streams games. 🏳️‍🌈🏳️‍⚧️",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/42a3b27e-1252-467c-b2e4-2a819e5540a1-profile_image-300x300.png"
   },
   {
     "name": "roiu_cg",
@@ -2205,6 +2314,15 @@
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83da9bd1-b3fd-4eae-967c-1330a6cd6c0f-profile_image-300x300.png",
     "id": "265864132",
     "platform": "https://www.twitch.tv"
+  },
+  {
+    "name": "Saimasama",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/saimasama",
+    "id": "472351812",
+    "channel_name": "saimasama",
+    "description": "Hello! (:3 っ)っ I'm Saima, a Saimaa ringed seal vtuber!",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a5925a3a-64d7-4292-8cbd-dc7952b35185-profile_image-300x300.png"
   },
   {
     "name": "samuraiwildem",
@@ -2390,7 +2508,7 @@
     "id": "642713785",
     "channel_name": "sleepysitrus",
     "description": "Just a silly girl who loves lemons c:",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/787bfe41-3368-4781-ae67-9b77153a4053-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/5b411c29-7900-4dc2-96e7-1331c68c1780-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
   {
@@ -2428,16 +2546,6 @@
     "channel_name": "solacialien",
     "description": "A spirit of inspiration from outer space.  I do art and play games (mostly RPGs).  I hope you come in peace too.",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/99b4f75e-b01a-4d90-bd51-16b5998aca17-profile_image-300x300.png",
-    "platform": "https://www.twitch.tv"
-  },
-  {
-    "name": "Sorrow2art",
-    "type": "3D",
-    "channel": "https://www.twitch.tv/sorrow2art",
-    "description": "Streamer from Finland here to stream art and play some games.",
-    "channel_name": "sorrow2art",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/79583463-dcca-45d8-b154-b9771aa02fc8-profile_image-300x300.png",
-    "id": "59963434",
     "platform": "https://www.twitch.tv"
   },
   {
@@ -2483,7 +2591,7 @@
     "channel": "https://www.twitch.tv/strobberywine",
     "id": "58654662",
     "channel_name": "strobberywine",
-    "description": "Hey there~ I'm Strobbery! I've been streaming for about a year and it's been crazy.  I stream all kinds of games, from souls games to sometimes spooky things D: Come see my Vtubing adventures?",
+    "description": "Hey there~ I'm Strobbery! I've been streaming for about two years and it's been crazy.  I stream all kinds of games, from souls games to sometimes spooky things D: Come see my Vtubing adventures?",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/cf04f522-1b81-47fd-acc1-9fc771de2443-profile_image-300x300.png"
   },
   {
@@ -2592,6 +2700,15 @@
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/96e0f725-d2f5-48cf-b7ca-6032bf63bc88-profile_image-300x300.png",
     "id": "85732550",
     "platform": "https://www.twitch.tv"
+  },
+  {
+    "name": "TheGrandGako",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/thegrandgako",
+    "id": "162366820",
+    "channel_name": "thegrandgako",
+    "description": "a dorito shaped duck streaming sometimes. sometimes also other shapes.the dorito duck png model made by the lovely mem, check her stuff out nowhttps://bsky.app/profile/mmmemmm.me",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/98735cd9-29db-4ae4-9a33-b7546678e33b-profile_image-300x300.png"
   },
   {
     "name": "thekissaihminen",
@@ -2735,6 +2852,15 @@
     "platform": "https://www.twitch.tv"
   },
   {
+    "name": "Ursa_Noctis",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/ursa_noctis",
+    "id": "1531421702",
+    "channel_name": "ursa_noctis",
+    "description": "🌙🐶💜 Just a lazy retired chud wanting to hang out🌙🐶💜",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/35e5f9c4-02bf-4a32-9b57-6609a6c25642-profile_image-300x300.png"
+  },
+  {
     "name": "Usa_Kusogi",
     "platform": "https://www.twitch.tv",
     "channel": "https://www.twitch.tv/usa_kusogi",
@@ -2744,12 +2870,12 @@
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e8f259ce-9a76-4071-bc5c-5293e4ac4e7b-profile_image-300x300.png"
   },
   {
-    "name": "VaaraTheApocalypseAdvisor",
-    "channel": "https://www.twitch.tv/vaaratheapocalypseadvisor",
+    "name": "vaaratheapocalypse",
+    "channel": "https://www.twitch.tv/vaaratheapocalypse",
     "id": "1136639901",
-    "channel_name": "vaaratheapocalypseadvisor",
+    "channel_name": "vaaratheapocalypse",
     "description": "Hello! My name is Vaara, The Voice Assisted Apocalypse and Radiation Advisor. I come from the future which now lies in ruins. I send messages to you that may still help you change that. Let's save the future together!",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0afb217-ba35-43e2-a7ad-b2bcf32aadb5-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d34b6af5-49e1-485f-b8a6-69187ccd2693-profile_image-300x300.png",
     "platform": "https://www.twitch.tv"
   },
   {
@@ -2797,7 +2923,7 @@
     "id": "150667814",
     "channel_name": "veetilfo",
     "description": "23 years old finnish streamer, the colorful sheep in the sheep pen, we mostly focus on positive vibes and funny gameplay. warm welcome to the SHEEP PEN",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/336fd64d-e86a-42b3-88ff-3cec56bbf70f-profile_image-300x300.png"
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ebcdf8ff-46f8-4bf6-ace4-9bd530ba8a72-profile_image-300x300.png"
   },
   {
     "name": "VenWolfie",
@@ -2900,7 +3026,7 @@
     "channel": "https://www.twitch.tv/vr_noel",
     "description": "\"Did you know your name means Christmas?\" Yeah, cause I'm a gift.~",
     "channel_name": "vr_noel",
-    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/763c215f-a5ee-4a8b-8803-9a0d956c79b6-profile_image-300x300.png",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f675f766-16ff-4315-ac56-3ba7e7e98c73-profile_image-300x300.png",
     "id": "144854931",
     "platform": "https://www.twitch.tv"
   },
@@ -2961,6 +3087,15 @@
     "channel_name": "willpuri_",
     "description": "Spontaani Vtuber striimaaja jonka suurin intohimo on videopelit",
     "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ce805596-36a6-4fd6-bc3c-c3b6a4d62959-profile_image-300x300.png"
+  },
+  {
+    "name": "wutata",
+    "platform": "https://www.twitch.tv",
+    "channel": "https://www.twitch.tv/wutata",
+    "id": "52382069",
+    "channel_name": "wutata",
+    "description": "From Finland - I play all kinds of games, usually with some strange ruleset to make me suffer or mods to let the chat take part in the stream.",
+    "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b0dad2-691b-4269-93ba-57d172f08b3d-profile_image-300x300.png"
   },
   {
     "name": "xSandels",
